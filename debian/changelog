@@ -1,3 +1,9 @@
+qscintilla2 (2.14.1+dfsg-1deepin1) unstable; urgency=medium
+
+  * Bump version to 2.14.1+dfsg-1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:31:16 +0800
+
 qscintilla2 (2.14.1+dfsg-1) unstable; urgency=medium
 
   * Team upload.
